@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Original source material (third-party tabs): kept locally, never published
+songs/*/source/
